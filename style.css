@@ -1,0 +1,22 @@
+* {
+
+    margin: 0;
+}
+
+
+header {
+
+    background-color: rgb(102, 102, 216);
+    height: 3rem;
+
+}
+
+header a {
+    border-left: 2px solid rgba(223, 10, 10, 0.993);
+    color: white;
+    margin: 40px;
+    text-align: center;
+    padding-left: 15px;
+
+
+}
